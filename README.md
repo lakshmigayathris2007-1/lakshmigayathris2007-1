@@ -140,7 +140,6 @@ public class LakshmiGayathri {
  
 <img src="https://streak-stats.demolab.com?user=lakshmigayathris2007-1&background=0B1F3A&border=155E75&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=E2E8F0&dates=94A3B8" alt="Contribution streak" />
  
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lakshmigayathris2007-1&bg_color=0B1F3A&color=E2E8F0&line=22D3EE&point=8B5CF6&area=true&area_color=155E75&hide_border=true" alt="Contribution activity graph" />
  
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lakshmigayathris2007-1/lakshmigayathris2007-1/output/snake-dark.svg" />

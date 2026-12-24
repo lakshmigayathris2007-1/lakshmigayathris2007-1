@@ -1,143 +1,129 @@
-
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:101B35,50:164E63,100:6D5DFB&text=LAKSHMI%20GAYATHRI&fontColor=FFFFFF&fontSize=48&fontAlignY=45&desc=Building%20Ideas%20Into%20Technology&descAlignY=65&descSize=17&animation=fadeIn&stroke=38D9E6&strokeWidth=1" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38D9E6&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Full+Stack+Developer;AI+%26+Geospatial+Enthusiast;Exploring+Data+Science+%26+Emerging+Tech" />
-
+ 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1F3A,55:155E75,100:7C3AED&text=LAKSHMI%20GAYATHRI&fontColor=FFFFFF&fontSize=46&fontAlignY=36&desc=Turning%20learning%20into%20working%20software&descSize=17&descAlignY=58&animation=fadeIn" alt="Lakshmi Gayathri" />
+ 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=420&lines=CSE+Student;Software+Developer;Full+Stack+Development;AI+%26+Geospatial+Technology" alt="CSE Student | Software Developer | Full Stack Development | AI and Geospatial Technology" />
+ 
+**Computer Science Engineering Student · Software Developer · Full Stack · AI & Geospatial**
+ 
+<a href="https://www.linkedin.com/in/lakshmigayathri-s-ab6b8a321"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://github.com/lakshmigayathris2007-1?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0B1F3A?style=for-the-badge&logo=github&logoColor=22D3EE" alt="Repositories" /></a>
+ 
 </div>
-
----
-
-<h2 align="center">👩‍💻 About Me</h2>
-
-<p align="center">
-I'm a Computer Science Engineering student passionate about building meaningful technology and solving real-world problems.
-</p>
-
-- 🎓 Computer Science Engineering Student
-- 💻 Interested in Software Development and Problem Solving
-- 🌱 Currently strengthening Java, DSA and Full Stack Development
-- 🤖 Exploring Artificial Intelligence and Data Science
-- 🌍 Interested in Geospatial Technology
-- 🚀 I believe in learning by building real-world projects.
-
----
-
-<h2 align="center">⚡ Tech Stack</h2>
-
-<h3 align="center">Programming Languages</h3>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,java" />
-</p>
-
-<h3 align="center">Web Development</h3>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,mongodb" />
-</p>
-
-<h3 align="center">Tools & Technologies</h3>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,mysql,vscode" />
-</p>
-
----
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<table align="center">
+ 
+<h2 align="center">About Me</h2>
+ 
+I'm a Computer Science Engineering student who learns by building: taking a concept from class and turning it into something that runs.
+ 
+- ☕ **Core:** Java, Data Structures & Algorithms, problem-solving
+- 🌐 **Building:** full-stack apps with React, Node.js and Spring Boot
+- 🧠 **Exploring:** AI and Data Science, from ML risk scoring to LLM agents
+- 🛰️ **Curious about:** GIS, remote sensing and Google Earth Engine
+ 
+<h2 align="center">Tech Stack</h2>
+ 
+<div align="center">
+ 
+**Programming Languages**
+ 
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,c,cpp&theme=dark&perline=8" alt="java, python, js, ts, c, cpp" />
+ 
+**Frontend**
+ 
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind&theme=dark&perline=8" alt="html, css, react, vite, tailwind" />
+ 
+**Backend**
+ 
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express,fastapi&theme=dark&perline=8" alt="spring, nodejs, express, fastapi" />
+ 
+**Databases**
+ 
+<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark&perline=8" alt="mysql, mongodb" />
+ 
+**Tools & Platforms**
+ 
+<img src="https://skillicons.dev/icons?i=git,github,docker,maven,gradle,vscode&theme=dark&perline=8" alt="git, github, docker, maven, gradle, vscode" />
+ 
+**AI · Data Science · Geospatial**
+ 
+<img src="https://img.shields.io/badge/scikit--learn-0B1F3A?style=flat-square&logo=scikitlearn&logoColor=22D3EE" alt="scikit-learn" /> <img src="https://img.shields.io/badge/pandas-0B1F3A?style=flat-square&logo=pandas&logoColor=22D3EE" alt="pandas" /> <img src="https://img.shields.io/badge/CatBoost-0B1F3A?style=flat-square" alt="CatBoost" /> <img src="https://img.shields.io/badge/LightGBM-0B1F3A?style=flat-square" alt="LightGBM" /> <img src="https://img.shields.io/badge/SHAP-0B1F3A?style=flat-square" alt="SHAP" /> <img src="https://img.shields.io/badge/LangChain-0B1F3A?style=flat-square&logo=langchain&logoColor=22D3EE" alt="LangChain" /> <img src="https://img.shields.io/badge/LangGraph-0B1F3A?style=flat-square&logo=langgraph&logoColor=22D3EE" alt="LangGraph" />
+<br />
+<img src="https://img.shields.io/badge/GIS-0B1F3A?style=flat-square" alt="GIS" /> <img src="https://img.shields.io/badge/Remote%20Sensing-0B1F3A?style=flat-square" alt="Remote Sensing" /> <img src="https://img.shields.io/badge/Google%20Earth%20Engine-0B1F3A?style=flat-square&logo=googleearthengine&logoColor=22D3EE" alt="Google Earth Engine" />
+ 
+</div>
+ 
+<h2 align="center">Featured Projects</h2>
+ 
+<table>
 <tr>
-<td width="50%" align="center">
-
-### AssignHub
-
-An assignment management platform designed to simplify academic workflows.
-
-<a href="https://github.com/lakshmigayathris2007-1">View GitHub →</a>
-
+<td width="50%" valign="top">
+<h3><a href="https://github.com/lakshmigayathris2007-1/returnguard-ai">🛡️ ReturnGuard AI</a></h3>
+<p>Scores e-commerce return requests for fraud risk and explains each decision with SHAP, with role-based views for different teams.</p>
+<p><img src="https://img.shields.io/badge/Python-0B1F3A?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-0B1F3A?style=flat-square" alt="FastAPI" /> <img src="https://img.shields.io/badge/CatBoost-0B1F3A?style=flat-square" alt="CatBoost" /> <img src="https://img.shields.io/badge/LightGBM-0B1F3A?style=flat-square" alt="LightGBM" /> <img src="https://img.shields.io/badge/SHAP-0B1F3A?style=flat-square" alt="SHAP" /> <img src="https://img.shields.io/badge/MySQL-0B1F3A?style=flat-square" alt="MySQL" /> <img src="https://img.shields.io/badge/Docker-0B1F3A?style=flat-square" alt="Docker" /></p>
+<p><a href="https://github.com/lakshmigayathris2007-1/returnguard-ai"><b>View repository →</b></a></p>
 </td>
-<td width="50%" align="center">
-
-### EduTrack AI
-
-An AI-based academic management project.
-
-<a href="https://github.com/lakshmigayathris2007-1">View GitHub →</a>
-
+<td width="50%" valign="top">
+<h3><a href="https://github.com/lakshmigayathris2007-1/Agentic-LLM-Data-Analyst-Report-Generator">🤖 Agentic Data Analyst</a></h3>
+<p>Multi-agent system that analyzes uploaded datasets, builds charts, answers natural-language questions and exports PDF/DOCX reports.</p>
+<p><img src="https://img.shields.io/badge/Python-0B1F3A?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-0B1F3A?style=flat-square" alt="FastAPI" /> <img src="https://img.shields.io/badge/LangChain-0B1F3A?style=flat-square" alt="LangChain" /> <img src="https://img.shields.io/badge/LangGraph-0B1F3A?style=flat-square" alt="LangGraph" /> <img src="https://img.shields.io/badge/React-0B1F3A?style=flat-square" alt="React" /></p>
+<p><a href="https://github.com/lakshmigayathris2007-1/Agentic-LLM-Data-Analyst-Report-Generator"><b>View repository →</b></a></p>
 </td>
 </tr>
-
 <tr>
-<td width="50%" align="center">
-
-### Hospital Management System
-
-A digital solution for managing hospital operations.
-
-<a href="https://github.com/lakshmigayathris2007-1">View GitHub →</a>
-
+<td width="50%" valign="top">
+<h3><a href="https://github.com/lakshmigayathris2007-1/ATS-AI-Resume-Checker">📄 ATS Resume Checker</a></h3>
+<p>Processes resumes in bulk through a four-stage AI pipeline (Scan, Match, Detect, Rank) and auto-shortlists candidates.</p>
+<p><img src="https://img.shields.io/badge/React-0B1F3A?style=flat-square" alt="React" /> <img src="https://img.shields.io/badge/Node.js-0B1F3A?style=flat-square" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-0B1F3A?style=flat-square" alt="Express" /> <img src="https://img.shields.io/badge/Claude%20API-0B1F3A?style=flat-square" alt="Claude API" /></p>
+<p><a href="https://github.com/lakshmigayathris2007-1/ATS-AI-Resume-Checker"><b>View repository →</b></a></p>
 </td>
-<td width="50%" align="center">
-
-### Resume Analyzer
-
-A project focused on resume analysis and evaluation.
-
-<a href="https://github.com/lakshmigayathris2007-1">View GitHub →</a>
-
+<td width="50%" valign="top">
+<h3><a href="https://github.com/lakshmigayathris2007-1/resume-analyzer">☕ Intelligent Resume Analyzer</a></h3>
+<p>Offline resume ranking and skill-gap analysis against a job description, written in pure Java with no third-party libraries.</p>
+<p><img src="https://img.shields.io/badge/Java-0B1F3A?style=flat-square" alt="Java" /> <img src="https://img.shields.io/badge/HTML-0B1F3A?style=flat-square" alt="HTML" /> <img src="https://img.shields.io/badge/JavaScript-0B1F3A?style=flat-square" alt="JavaScript" /></p>
+<p><a href="https://github.com/lakshmigayathris2007-1/resume-analyzer"><b>View repository →</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/lakshmigayathris2007-1/Soil-Type-Land-Management-">🌱 Soil Type & Land Management</a></h3>
+<p>REST backend for soil, land, crop, fertilizer and irrigation records in a layered Spring Boot architecture.</p>
+<p><img src="https://img.shields.io/badge/Java-0B1F3A?style=flat-square" alt="Java" /> <img src="https://img.shields.io/badge/Spring%20Boot-0B1F3A?style=flat-square" alt="Spring Boot" /> <img src="https://img.shields.io/badge/JPA-0B1F3A?style=flat-square" alt="JPA" /> <img src="https://img.shields.io/badge/MySQL-0B1F3A?style=flat-square" alt="MySQL" /></p>
+<p><a href="https://github.com/lakshmigayathris2007-1/Soil-Type-Land-Management-"><b>View repository →</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/lakshmigayathris2007-1/hospital-management-system">🏥 Hospital Management System</a></h3>
+<p>Patients, appointments, wards and billing, secured with JWT authentication and role-based access.</p>
+<p><img src="https://img.shields.io/badge/React-0B1F3A?style=flat-square" alt="React" /> <img src="https://img.shields.io/badge/Node.js-0B1F3A?style=flat-square" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-0B1F3A?style=flat-square" alt="Express" /> <img src="https://img.shields.io/badge/JWT-0B1F3A?style=flat-square" alt="JWT" /></p>
+<p><a href="https://github.com/lakshmigayathris2007-1/hospital-management-system"><b>View repository →</b></a></p>
 </td>
 </tr>
 </table>
-
----
-
-<h2 align="center">📊 GitHub Analytics</h2>
-
+ 
+<h2 align="center">GitHub Analytics</h2>
+ 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lakshmigayathris2007-1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshmigayathris2007-1&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=lakshmigayathris2007-1&theme=tokyonight&hide_border=true" />
-
+ 
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lakshmigayathris2007-1&theme=tokyonight" alt="profile-details" />
+ 
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lakshmigayathris2007-1&theme=tokyonight" alt="stats" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lakshmigayathris2007-1&theme=tokyonight" alt="repos-per-language" />
+ 
+<img src="https://streak-stats.demolab.com?user=lakshmigayathris2007-1&background=0B1F3A&border=155E75&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=E2E8F0&dates=94A3B8" alt="Contribution streak" />
+ 
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lakshmigayathris2007-1&bg_color=0B1F3A&color=E2E8F0&line=22D3EE&point=8B5CF6&area=true&area_color=155E75&hide_border=true" alt="Contribution activity graph" />
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lakshmigayathris2007-1/lakshmigayathris2007-1/output/snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/lakshmigayathris2007-1/lakshmigayathris2007-1/output/snake.svg" alt="Contribution snake animation" />
+</picture>
+ 
 </div>
-
----
-
-<h2 align="center">🐍 Contribution Journey</h2>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/lakshmigayathris2007-1/lakshmigayathris2007-1/output/github-contribution-grid-snake.svg" width="100%" />
-
-</div>
-
----
-
-<h2 align="center">🤝 Connect With Me</h2>
-
-<div align="center">
-
-<a href="https://github.com/lakshmigayathris2007-1">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101B35,50:164E63,100:6D5DFB&height=120&section=footer" width="100%" />
-
-### ✨ Thanks for visiting my profile!
-
-**Let's connect, collaborate and build something meaningful.**
-
-</div>
+ 
+<h2 align="center">Connect With Me</h2>
+ 
+<p align="center">
+<a href="https://www.linkedin.com/in/lakshmigayathri-s-ab6b8a321">LinkedIn</a> · <a href="https://github.com/lakshmigayathris2007-1">GitHub</a>
+</p>
+ 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0B1F3A,55:155E75,100:7C3AED" alt="" />
+ 

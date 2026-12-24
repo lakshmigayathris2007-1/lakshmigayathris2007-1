@@ -1,24 +1,37 @@
 <div align="center">
  
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1F3A,55:155E75,100:7C3AED&text=LAKSHMI%20GAYATHRI&fontColor=FFFFFF&fontSize=46&fontAlignY=36&desc=Turning%20learning%20into%20working%20software&descSize=17&descAlignY=58&animation=fadeIn" alt="Lakshmi Gayathri" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1F3A,55:155E75,100:7C3AED&text=LAKSHMI%20GAYATHRI&fontColor=FFFFFF&fontSize=46&fontAlignY=40&animation=fadeIn" alt="Lakshmi Gayathri" />
  
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=420&lines=CSE+Student;Software+Developer;Full+Stack+Development;AI+%26+Geospatial+Technology" alt="CSE Student | Software Developer | Full Stack Development | AI and Geospatial Technology" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=420&lines=%24+whoami;%3E+Software+Developer;%3E+Full+Stack+Development;%3E+AI+%26+Geospatial+Technology" alt="CSE Student | Software Developer | Full Stack Development | AI and Geospatial Technology" />
  
 **Computer Science Engineering Student · Software Developer · Full Stack · AI & Geospatial**
  
 <a href="https://www.linkedin.com/in/lakshmigayathri-s-ab6b8a321"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="https://github.com/lakshmigayathris2007-1?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0B1F3A?style=for-the-badge&logo=github&logoColor=22D3EE" alt="Repositories" /></a>
  
+<p>
+<a href="#about-me">👩‍💻 About</a> · <a href="#tech-stack">⚙️ Stack</a> · <a href="#featured-projects">🚀 Projects</a> · <a href="#github-analytics">📊 Analytics</a> · <a href="#connect-with-me">🤝 Connect</a>
+</p>
+ 
 </div>
  
 <h2 align="center">About Me</h2>
  
-I'm a Computer Science Engineering student who learns by building: taking a concept from class and turning it into something that runs.
+```java
+public class LakshmiGayathri {
+    String role = "Computer Science Engineering Student";
+    String[] core = {"Java", "Data Structures & Algorithms", "Problem Solving"};
+    String[] building = {"React", "Node.js", "Spring Boot"};
+    String[] exploring = {"AI", "Data Science", "Geospatial Technology"};
  
-- ☕ **Core:** Java, Data Structures & Algorithms, problem-solving
-- 🌐 **Building:** full-stack apps with React, Node.js and Spring Boot
-- 🧠 **Exploring:** AI and Data Science, from ML risk scoring to LLM agents
-- 🛰️ **Curious about:** GIS, remote sensing and Google Earth Engine
+    void everyDay() {
+        learn();
+        build();
+        debug();
+        repeat();
+    }
+}
+```
  
 <h2 align="center">Tech Stack</h2>
  
@@ -54,6 +67,9 @@ I'm a Computer Science Engineering student who learns by building: taking a conc
  
 <h2 align="center">Featured Projects</h2>
  
+<details open>
+<summary><b>🧠 AI &amp; Machine Learning</b> (click to expand)</summary>
+<br />
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -69,6 +85,12 @@ I'm a Computer Science Engineering student who learns by building: taking a conc
 <p><a href="https://github.com/lakshmigayathris2007-1/Agentic-LLM-Data-Analyst-Report-Generator"><b>View repository →</b></a></p>
 </td>
 </tr>
+</table>
+</details>
+<details>
+<summary><b>📄 Resume Intelligence</b> (click to expand)</summary>
+<br />
+<table>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/lakshmigayathris2007-1/ATS-AI-Resume-Checker">📄 ATS Resume Checker</a></h3>
@@ -83,6 +105,12 @@ I'm a Computer Science Engineering student who learns by building: taking a conc
 <p><a href="https://github.com/lakshmigayathris2007-1/resume-analyzer"><b>View repository →</b></a></p>
 </td>
 </tr>
+</table>
+</details>
+<details>
+<summary><b>🏗️ Backend &amp; Full Stack</b> (click to expand)</summary>
+<br />
+<table>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/lakshmigayathris2007-1/Soil-Type-Land-Management-">🌱 Soil Type & Land Management</a></h3>
@@ -98,6 +126,8 @@ I'm a Computer Science Engineering student who learns by building: taking a conc
 </td>
 </tr>
 </table>
+</details>
+ 
  
 <h2 align="center">GitHub Analytics</h2>
  
